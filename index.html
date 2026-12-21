@@ -1,0 +1,488 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4f1eb">
+
+  <title>FORME Studio — Spaces with Intention</title>
+  <meta name="description" content="FORME Studio is a Cape Town interior design practice creating thoughtful, timeless spaces.">
+
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="announcement">
+    <span>INDEPENDENT INTERIOR DESIGN STUDIO</span>
+    <span>CAPE TOWN, SOUTH AFRICA — 2026</span>
+  </div>
+
+  <!-- NAVIGATION -->
+  <header class="header">
+    <a href="#home" class="logo">
+      <span>FORME</span>
+      <small>STUDIO</small>
+    </a>
+
+    <nav class="navigation" id="navigation">
+      <a href="#work">Our work</a>
+      <a href="#studio">The studio</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta">Start a project <span>↗</span></a>
+    </nav>
+
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+
+      <div class="hero-content">
+        <div class="eyebrow reveal">
+          <span class="eyebrow-line"></span>
+          SPACES WITH INTENTION
+        </div>
+
+        <h1 class="hero-title reveal">
+          A quieter kind<br>
+          of <em>luxury.</em>
+        </h1>
+
+        <p class="hero-description reveal">
+          Thoughtful interiors. Natural materials.
+          Spaces designed around the way we live.
+        </p>
+
+        <a href="#work" class="under-link reveal">
+          Explore our work <span>↗</span>
+        </a>
+
+        <div class="hero-meta">
+          <span>INTERIOR ARCHITECTURE & DESIGN</span>
+          <span>EST. 2018</span>
+        </div>
+      </div>
+
+      <div class="hero-image reveal">
+        <img
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85"
+          alt="Elegant contemporary living room with natural materials"
+          fetchpriority="high"
+        >
+        <div class="image-caption">
+          <span>01 / PRIVATE RESIDENCE</span>
+          <span>CAPE TOWN</span>
+        </div>
+      </div>
+
+      <div class="hero-scroll">
+        <span>SCROLL TO DISCOVER</span>
+        <span class="scroll-rule"></span>
+        <span>33°55' S — 18°25' E</span>
+      </div>
+
+    </section>
+
+    <!-- BRAND STATEMENT -->
+    <section class="intro section-pad">
+
+      <div class="section-label reveal">
+        <span>01</span> OUR PHILOSOPHY
+      </div>
+
+      <div class="intro-grid">
+        <h2 class="reveal">
+          Beauty in the<br>
+          things we <em>keep.</em>
+        </h2>
+
+        <div class="intro-copy reveal">
+          <p>
+            We believe a beautiful space is never about
+            having more. It's about finding the right balance
+            between form, function and feeling.
+          </p>
+          <p>
+            At FORME, every material, proportion and detail
+            has a purpose. The result is design that feels
+            effortless, personal and enduring.
+          </p>
+          <a href="#studio" class="under-link">
+            Discover our approach <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="intro-bottom">
+        <span>FORME STUDIO</span>
+        <span>DESIGN THAT FEELS LIKE HOME.</span>
+      </div>
+
+    </section>
+
+    <!-- SELECTED WORK -->
+    <section class="work section-pad" id="work">
+
+      <div class="work-heading">
+        <div>
+          <div class="section-label reveal">
+            <span>02</span> SELECTED PROJECTS
+          </div>
+          <h2 class="reveal">Spaces that <em>speak.</em></h2>
+        </div>
+
+        <p class="work-description reveal">
+          A selection of residential and commercial spaces
+          shaped by thoughtful design and timeless materials.
+        </p>
+      </div>
+
+      <div class="filters reveal">
+        <button class="filter active" data-filter="all">All projects</button>
+        <button class="filter" data-filter="residential">Residential</button>
+        <button class="filter" data-filter="commercial">Commercial</button>
+      </div>
+
+      <div class="project-grid">
+
+        <article class="project project-large" data-category="residential">
+          <a href="#contact" class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1500&q=85"
+              alt="Refined minimalist residential interior"
+              loading="lazy"
+            >
+            <span class="view-project">EXPLORE PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-type">RESIDENTIAL / 2026</span>
+              <h3>The Still House</h3>
+            </div>
+            <span class="project-place">CONSTANTIA, CPT</span>
+          </div>
+        </article>
+
+        <article class="project project-small" data-category="commercial">
+          <a href="#contact" class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1300&q=85"
+              alt="Warm contemporary kitchen with natural finishes"
+              loading="lazy"
+            >
+            <span class="view-project">EXPLORE PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-type">COMMERCIAL / 2025</span>
+              <h3>Form & Function</h3>
+            </div>
+            <span class="project-place">CAPE TOWN</span>
+          </div>
+        </article>
+
+        <article class="project project-small" data-category="residential">
+          <a href="#contact" class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1300&q=85"
+              alt="Contemporary home with warm architectural details"
+              loading="lazy"
+            >
+            <span class="view-project">EXPLORE PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-type">RESIDENTIAL / 2025</span>
+              <h3>The Open House</h3>
+            </div>
+            <span class="project-place">FRANSCHHOEK</span>
+          </div>
+        </article>
+
+        <article class="project project-large project-last" data-category="commercial">
+          <a href="#contact" class="project-image">
+            <img
+              src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1500&q=85"
+              alt="Architectural villa surrounded by greenery"
+              loading="lazy"
+            >
+            <span class="view-project">EXPLORE PROJECT ↗</span>
+          </a>
+          <div class="project-info">
+            <div>
+              <span class="project-type">COMMERCIAL / 2025</span>
+              <h3>Casa Verde</h3>
+            </div>
+            <span class="project-place">WESTERN CAPE</span>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="work-footer">
+        <span>FOUR PROJECTS / ONE PHILOSOPHY</span>
+        <a href="#contact" class="under-link">Have a project in mind? <span>↗</span></a>
+      </div>
+
+    </section>
+
+    <!-- STUDIO -->
+    <section class="studio section-pad" id="studio">
+
+      <div class="section-label reveal">
+        <span>03</span> THE STUDIO
+      </div>
+
+      <div class="studio-grid">
+
+        <div class="studio-image reveal">
+          <img
+            src="https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1400&q=85"
+            alt="Calm architectural interior with considered natural finishes"
+            loading="lazy"
+          >
+          <span>OUR WORLD / OUR APPROACH</span>
+        </div>
+
+        <div class="studio-content">
+          <span class="eyebrow reveal">A DIFFERENT WAY OF THINKING</span>
+
+          <h2 class="reveal">
+            Designed with<br>
+            purpose.<br>
+            <em>Made to belong.</em>
+          </h2>
+
+          <p class="reveal">
+            FORME is an independent interior design practice
+            based in Cape Town, working across residential
+            and commercial environments.
+          </p>
+
+          <p class="reveal">
+            Our approach is rooted in simplicity, craftsmanship
+            and a deep appreciation for natural materials.
+            We create spaces that are not only visually
+            considered, but genuinely enjoyable to inhabit.
+          </p>
+
+          <a href="#contact" class="under-link reveal">
+            Get to know us <span>↗</span>
+          </a>
+
+          <div class="studio-mark">
+            <span>F.</span>
+            <small>FORME STUDIO / EST. 2018</small>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="manifesto">
+
+      <div class="manifesto-content">
+        <span class="eyebrow">A THOUGHT WE DESIGN BY</span>
+
+        <h2>
+          Less, but<br>
+          <em>meaningful.</em>
+        </h2>
+
+        <p>
+          The most beautiful spaces don't demand attention.
+          They earn it through the details.
+        </p>
+
+        <span class="manifesto-index">FORME / 004</span>
+      </div>
+
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services section-pad" id="services">
+
+      <div class="work-heading">
+        <div>
+          <div class="section-label reveal">
+            <span>04</span> WHAT WE DO
+          </div>
+          <h2 class="reveal">Our <em>expertise.</em></h2>
+        </div>
+
+        <p class="work-description reveal">
+          A considered approach from the first conversation
+          through to the final details.
+        </p>
+      </div>
+
+      <div class="service-list">
+
+        <article class="service reveal">
+          <span>01</span>
+          <div>
+            <h3>Residential interiors</h3>
+            <p>Personal spaces designed around everyday living.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service reveal">
+          <span>02</span>
+          <div>
+            <h3>Commercial interiors</h3>
+            <p>Distinctive environments for modern businesses.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service reveal">
+          <span>03</span>
+          <div>
+            <h3>Spatial planning</h3>
+            <p>Making every proportion and square metre count.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service reveal">
+          <span>04</span>
+          <div>
+            <h3>Material & finish selection</h3>
+            <p>Carefully selected textures, finishes and details.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+        <article class="service reveal">
+          <span>05</span>
+          <div>
+            <h3>Renovation concepts</h3>
+            <p>Giving existing spaces a thoughtful new direction.</p>
+          </div>
+          <span class="service-arrow">↗</span>
+        </article>
+
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact section-pad" id="contact">
+
+      <div class="section-label reveal">
+        <span>05</span> YOUR NEXT CHAPTER
+      </div>
+
+      <div class="contact-grid">
+
+        <div class="contact-copy">
+          <span class="eyebrow reveal">LET'S CREATE SOMETHING CONSIDERED</span>
+
+          <h2 class="reveal">
+            A good space<br>
+            starts with<br>
+            <em>a conversation.</em>
+          </h2>
+
+          <p class="reveal">
+            Have a project in mind? Tell us a little about it.
+            We'd love to hear what you're imagining.
+          </p>
+
+          <a href="mailto:hello@formestudio.co.za" class="email-link reveal">
+            hello@formestudio.co.za ↗
+          </a>
+        </div>
+
+        <form class="contact-form" id="contactForm">
+
+          <div class="form-top">
+            <span>PROJECT ENQUIRY</span>
+            <span>01 — 05</span>
+          </div>
+
+          <label for="name">Your name</label>
+          <input id="name" name="name" type="text" placeholder="Full name" required>
+
+          <label for="email">Email address</label>
+          <input id="email" name="email" type="email" placeholder="Your email" required>
+
+          <label for="type">Project type</label>
+          <select id="type" name="type" required>
+            <option value="" disabled selected>Select a service</option>
+            <option>Residential interiors</option>
+            <option>Commercial interiors</option>
+            <option>Spatial planning</option>
+            <option>Material & finish selection</option>
+            <option>Renovation concepts</option>
+            <option>Other</option>
+          </select>
+
+          <label for="message">Tell us about your project</label>
+          <textarea id="message" name="message" rows="4" placeholder="Your ideas, plans and vision..." required></textarea>
+
+          <button class="submit-btn" type="submit">
+            Send enquiry <span>↗</span>
+          </button>
+
+          <p class="form-note">
+            Your email application will open with your enquiry prepared.
+          </p>
+
+        </form>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+
+    <div class="footer-main">
+      <a href="#home" class="logo footer-logo">
+        <span>FORME</span>
+        <small>STUDIO</small>
+      </a>
+
+      <p>Thoughtful spaces.<br>Considered living.</p>
+
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> FORME STUDIO</span>
+      <span>CAPE TOWN, SOUTH AFRICA</span>
+      <span>MADE WITH INTENTION.</span>
+    </div>
+
+  </footer>
+
+  <!-- GSAP -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- LENIS -->
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+
+  <!-- Main JavaScript -->
+  <script src="script.js"></script>
+
+</body>
+</html>
