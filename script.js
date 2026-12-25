@@ -224,7 +224,6 @@ ${name}`
 
   gsap.registerPlugin(ScrollTrigger);
 
-
   /* HERO INTRODUCTION */
 
   const hero = gsap.timeline({
@@ -295,22 +294,25 @@ ${name}`
   });
 
 
-  /* PROJECT IMAGE REVEALS */
+    /* PROJECT IMAGE FADE-INS */
 
   gsap.utils.toArray(".project-image").forEach(image => {
 
     gsap.fromTo(
       image,
       {
-        clipPath: "inset(0 0 12% 0)"
+        autoAlpha: 0,
+        y: 22
       },
       {
-        clipPath: "inset(0 0 0% 0)",
-        duration: 1,
+        autoAlpha: 1,
+        y: 0,
+        duration: 0.9,
         ease: "power2.out",
+        clearProps: "transform,opacity,visibility",
         scrollTrigger: {
           trigger: image,
-          start: "top 85%",
+          start: "top 86%",
           once: true
         }
       }
