@@ -15,15 +15,10 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
 
   <!-- Styles -->
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-
-  <div class="announcement">
-    <span>INDEPENDENT INTERIOR DESIGN STUDIO</span>
-    <span>CAPE TOWN, SOUTH AFRICA — 2026</span>
-  </div>
 
   <!-- NAVIGATION -->
   <header class="header">
@@ -39,7 +34,7 @@
       <a href="#contact" class="nav-cta">Start a project <span>↗</span></a>
     </nav>
 
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-controls="navigation" aria-expanded="false">
       <span></span><span></span>
     </button>
   </header>
@@ -61,8 +56,8 @@
         </h1>
 
         <p class="hero-description reveal">
-          Thoughtful interiors. Natural materials.
-          Spaces designed around the way we live.
+          Rooms that feel like yours: calm, useful,
+          and made to last.
         </p>
 
         <a href="#work" class="under-link reveal">
@@ -110,14 +105,14 @@
 
         <div class="intro-copy reveal">
           <p>
-            We believe a beautiful space is never about
-            having more. It's about finding the right balance
-            between form, function and feeling.
+            Good design isn't about filling a room. It's about
+            noticing what matters, making space for it, and
+            letting the rest go.
           </p>
           <p>
-            At FORME, every material, proportion and detail
-            has a purpose. The result is design that feels
-            effortless, personal and enduring.
+            We work with light, proportion and materials to make
+            spaces that feel personal and work beautifully in
+            everyday life.
           </p>
           <a href="#studio" class="under-link">
             Discover our approach <span>↗</span>
@@ -144,15 +139,15 @@
         </div>
 
         <p class="work-description reveal">
-          A selection of residential and commercial spaces
-          shaped by thoughtful design and timeless materials.
+          Homes and working spaces, each shaped around the
+          people who use them and the character of the place.
         </p>
       </div>
 
       <div class="filters reveal">
-        <button class="filter active" data-filter="all">All projects</button>
-        <button class="filter" data-filter="residential">Residential</button>
-        <button class="filter" data-filter="commercial">Commercial</button>
+        <button class="filter active" data-filter="all" aria-pressed="true">All projects</button>
+        <button class="filter" data-filter="residential" aria-pressed="false">Residential</button>
+        <button class="filter" data-filter="commercial" aria-pressed="false">Commercial</button>
       </div>
 
       <div class="project-grid">
@@ -267,15 +262,15 @@
 
           <p class="reveal">
             FORME is an independent interior design practice
-            based in Cape Town, working across residential
-            and commercial environments.
+            based in Cape Town, working across homes and
+            commercial spaces.
           </p>
 
           <p class="reveal">
-            Our approach is rooted in simplicity, craftsmanship
-            and a deep appreciation for natural materials.
-            We create spaces that are not only visually
-            considered, but genuinely enjoyable to inhabit.
+            We start by understanding how a space needs to work
+            and what should stay. Then we bring the layout,
+            materials and details together so the result feels
+            natural to live or work in.
           </p>
 
           <a href="#contact" class="under-link reveal">
@@ -296,7 +291,7 @@
     <section class="manifesto">
 
       <div class="manifesto-content">
-        <span class="eyebrow">A THOUGHT WE DESIGN BY</span>
+        <span class="eyebrow">A THOUGHT WE RETURN TO</span>
 
         <h2>
           Less, but<br>
@@ -304,8 +299,8 @@
         </h2>
 
         <p>
-          The most beautiful spaces don't demand attention.
-          They earn it through the details.
+          A room should feel good on an ordinary day, not just
+          in a photograph. That's where the details matter.
         </p>
 
         <span class="manifesto-index">FORME / 004</span>
@@ -325,8 +320,8 @@
         </div>
 
         <p class="work-description reveal">
-          A considered approach from the first conversation
-          through to the final details.
+          From the first sketches to the last decisions on
+          site, we keep the whole space in view.
         </p>
       </div>
 
@@ -400,8 +395,9 @@
           </h2>
 
           <p class="reveal">
-            Have a project in mind? Tell us a little about it.
-            We'd love to hear what you're imagining.
+            Tell us what you're planning, where the project is,
+            and what you'd like the space to do. We'll take it
+            from there.
           </p>
 
           <a href="mailto:hello@formestudio.co.za" class="email-link reveal">
